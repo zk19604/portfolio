@@ -448,7 +448,15 @@ body.is-dragging .card:not(.is-dragging):hover { transform: none; box-shadow: no
 .spec__no { width: 56px; font-weight: 700; color: var(--ink-3); border-right: 1px solid var(--line); }
 .spec__table tbody th { width: 150px; font: 800 13px/1.4 var(--display); text-transform: uppercase; letter-spacing: .04em; border-right: 1px solid var(--line); }
 .spec__stack { line-height: 1.9; }
-.spec__stack i { font-style: normal; color: var(--accent); margin: 0 8px; }
+.spec__stack span { white-space: nowrap; }
+.spec__stack i { font-style: normal; color: var(--accent); margin: 0 4px 0 8px; }
+.spec__stack span { margin-right: 4px; }
+.spec__table { table-layout: fixed; }
+.spec__table thead th:nth-child(1) { width: 56px; }
+.spec__table thead th:nth-child(2) { width: 150px; }
+.spec__table thead th:nth-child(4) { width: 220px; }
+@media (max-width: 1080px) { .spec__table thead th:nth-child(2) { width: 120px; } .spec__table thead th:nth-child(4) { width: 170px; } }
+.spec__used { overflow-wrap: anywhere; }
 .spec__used { width: 220px; color: var(--ink-2); font-size: 11px; border-left: 1px dashed var(--line); }
 .spec__foot { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 9px 16px; border-top: 1px solid var(--ink); font-size: 10px; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); background: var(--line-2); }
 .spec__head { display: flex; justify-content: space-between; padding: 7px 12px; border-bottom: 1px solid var(--ink); font-size: 10px; text-transform: uppercase; letter-spacing: .08em; background: var(--line-2); }

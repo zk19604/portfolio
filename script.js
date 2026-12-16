@@ -347,7 +347,7 @@ function renderSkills() {
     <tr>
       <td class="spec__no">${n}</td>
       <th scope="row">${esc(k)}</th>
-      <td class="spec__stack">${v.map(s => `<span>${esc(s)}</span>`).join('<i>/</i>')}</td>
+      <td class="spec__stack">${v.map((s, i) => `<span>${esc(s)}${i < v.length - 1 ? '<i>/</i>' : ''}</span>`).join(' ')}</td>
       <td class="spec__used">${used.map(esc).join(', ')}</td>
     </tr>`).join('');
   const total = SKILLS.reduce((a, r) => a + r[2].length, 0);
